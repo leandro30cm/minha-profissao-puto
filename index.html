@@ -1,11 +1,149 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Soldador Profissional | Portfólio</title>
+    <style>
+        /* CSS EMBUTIDO */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 2rem 0;
+            text-align: center;
+            border-bottom: 5px solid #e67e22;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Seções */
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: #fff;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-left: 5px solid #e67e22;
+            padding-left: 15px;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Habilidades (Grid) */
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .skill-item {
+            background: #ecf0f1;
+            padding: 1rem;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        /* Contato */
+        .btn-contato {
+            display: inline-block;
+            background: #e67e22;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-contato:hover {
+            background: #d35400;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #2c3e50;
+            color: #fff;
+            margin-top: 3rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+        }
+    </style>
 </head>
 <body>
-    
+
+    <header>
+        <h1>Nome do Profissional</h1>
+        <p>Especialista em Soldagem Industrial e Estrutural</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <p>Com anos de experiência no setor metalúrgico, atuo com precisão técnica em diferentes processos de soldagem. Foco total em segurança, qualidade do acabamento e resistência estrutural, seguindo rigorosamente as normas técnicas (ABNT/AWS).</p>
+        </section>
+
+        <section id="especialidades">
+            <h2>Minhas Especialidades</h2>
+            <div class="skills">
+                <div class="skill-item">Solda MIG / MAG</div>
+                <div class="skill-item">Solda TIG</div>
+                <div class="skill-item">Eletrodo Revestido</div>
+                <div class="skill-item">Corte Plasma</div>
+                <div class="skill-item">Leitura de Projetos</div>
+                <div class="skill-item">Manutenção Industrial</div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Orçamentos e Serviços</h2>
+            <p>Precisa de um serviço de solda de alta qualidade? Seja para estruturas metálicas, reparos ou fabricação, estou à disposição.</p>
+            <br>
+            <p><strong>Telefone:</strong> (00) 99999-9999</p>
+            <p><strong>E-mail:</strong> contato@seusite.com.br</p>
+            <br>
+            <a href="mailto:seuemail@exemplo.com" class="btn-contato">Enviar E-mail agora</a>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Portfólio de Soldagem - Todos os direitos reservados.</p>
+    </footer>
+
 </body>
 </html>
